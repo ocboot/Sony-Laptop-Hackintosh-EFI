@@ -1,0 +1,28 @@
+{
+  "repo": "Sony-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Sony Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Sony Laptop (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "sony"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Sony/VAIO VJPG13C11N",
+      "slug": "sony-vaio-vjpg13c11n-efi",
+      "title_en": "Sony VAIO VJPG13C11N",
+      "folder": "Sony-VAIO-VJPG13C11N",
+      "version": "1.0.8"
+    }
+  ]
+}

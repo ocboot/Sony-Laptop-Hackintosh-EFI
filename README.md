@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Sony VAIO VJPG13C11N** — [EFI Download](https://github.com/ocboot/Sony-Laptop-Hackintosh-EFI/releases/download/latest/Sony-VAIO-VJPG13C11N-EFI.7z) · [Details](https://ocboot.com/sony-vaio-vjpg13c11n-efi/)
+- **Sony VAIO VJPG13C11N** — [EFI Download](https://github.com/ocboot/Sony-Laptop-Hackintosh-EFI/releases/download/latest/Sony-VAIO-VJPG13C11N-EFI.7z) · [Details](https://ocboot.com/sony-vaio-vjpg13c11n-hackintosh-efi/)
 
 ## Installation Guide
 
